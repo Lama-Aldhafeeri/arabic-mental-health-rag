@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.index
+*.jsonl
+*.csv
+*.xlsx
+*.zip
+*.log
+kb_store_shifaa/
+thesis_results/
